@@ -19,7 +19,7 @@ a {
     color: #0000a0
 }
 
-@media screen {
+@media (max-width: 600px) {
     body {
         width: 100%;
     }
